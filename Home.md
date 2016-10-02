@@ -3,10 +3,10 @@
 
 ***
 # 페이지 별 설명
-* Home Page
-* Registration Form
-* Register Success
-* Error
-* Login Form
-* Login Success
-* Login Fail
+## 1. Home Page
+## 2. Registration Form
+## 3. Register Success
+## 4. Error
+## 5. Login Form
+## 6. Login Success
+## 7. Login Fail
