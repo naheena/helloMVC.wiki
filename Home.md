@@ -14,7 +14,7 @@ get 방식을 통한 데이터 전달이 이루어지며, home.java에서 action
 ## 2. Registration Form
 ![](https://github.com/nahui-k/helloMVC/blob/master/image/registrationform.PNG)  
 아이디, 비밀번호, 이름, 성별, 이메일을 입력해 가입하는 화면이다.  
-
+registerForm.jsp를 통해 구현되어있다.
 ***
 
 ## 3. Register Success
